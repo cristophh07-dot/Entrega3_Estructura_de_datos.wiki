@@ -29,7 +29,7 @@ git clone https://github.com/cristophh07-dot/Entrega3_Estructura_de_datos.git
 cd Entrega3_Estructura_de_datos
 py -m venv .venv
 .venv\Scripts\activate
-pip install -r requirements.txt
+py -m pip install -r requirements.txt
 
 py main.py --cargar-ejemplo
 ```
