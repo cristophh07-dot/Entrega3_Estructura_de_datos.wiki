@@ -2,7 +2,7 @@
 
 Esta página explica cómo se calcula cada número de la aplicación. Las fórmulas son las del código del motor (`motor/`), con ejemplos que se pueden comprobar a mano.
 
-**Convenciones:** el dinero se guarda en pesos colombianos (COP). Las tasas son **efectivas anuales (E.A.)** y la base de tiempo es de **365 días**. En las fórmulas, una tasa del 12 % se escribe `0,12`.
+**Convenciones:** el dinero se guarda en pesos colombianos (COP). Las tasas son **efectivas anuales (E.A.)** y la base de tiempo es de **365 días**. En las fórmulas, una tasa del 12 % se escribe `0,12`. El sistema **no aplica retención en la fuente**: los dividendos, intereses y pagos de capital se toman por el valor que se recibe, igual que en el Excel de referencia del proyecto.
 
 ## 1. Costo promedio ponderado
 
@@ -97,16 +97,16 @@ rentabilidad acumulada = ganancia / total invertido
 
 - **Total invertido:** todas las compras, incluida la comisión.
 - **Ventas:** lo recibido en las ventas, ya descontada la comisión.
-- **Ingresos:** dividendos, intereses y capital recibidos, netos de retención.
+- **Ingresos:** dividendos, intereses y capital recibidos.
 
-**Ejemplo** (el mismo de la sección 1, con un dividendo neto de 30 y un precio actual de 150 por acción):
+**Ejemplo** (el mismo de la sección 1, con un dividendo recibido de 30 y un precio actual de 150 por acción):
 
 | Dato | Valor |
 |---|---|
 | Total invertido | 1.020 |
 | Ventas | 510 |
 | Valor actual (6 acciones × 150) | 900 |
-| Ingresos (dividendo neto) | 30 |
+| Ingresos (dividendo recibido) | 30 |
 | **Ganancia** | `900 + 510 + 30 − 1.020` = **420** |
 | **Rentabilidad acumulada** | `420 / 1.020` = **41,18 %** |
 
@@ -124,7 +124,7 @@ Los flujos, cada uno con su fecha, son:
 |---|---|
 | Compras: `−(cantidad × precio + comisión)` | Sale dinero (negativo) |
 | Ventas: `cantidad × precio − comisión` | Entra dinero (positivo) |
-| Dividendos, intereses y capital, netos de retención | Entra dinero (positivo) |
+| Dividendos, intereses y capital recibidos | Entra dinero (positivo) |
 | Valor actual del portafolio | Se toma como si entrara **hoy** (positivo) |
 
 **Ejemplo sencillo:** se invierten 1.000.000 y 365 días después el portafolio vale 1.100.000. Se resuelve `−1.000.000 + 1.100.000 / (1 + r) = 0`, y la rentabilidad E.A. es **10 %**.
@@ -158,7 +158,7 @@ ganancia = ganancia no realizada + ganancia realizada + ingresos
 |---|---|
 | Valorización (ganancia no realizada) | Valor de mercado de lo que aún tienes menos su costo |
 | Ventas (ganancia realizada) | Lo que ganaste en lo que ya vendiste |
-| Dividendos e intereses (ingresos) | Lo que te han pagado, neto de retención |
+| Dividendos e intereses (ingresos) | Lo que te han pagado |
 
 **Ejemplo** (el mismo de las secciones 1 y 5):
 
@@ -166,7 +166,7 @@ ganancia = ganancia no realizada + ganancia realizada + ingresos
 |---|---|---|
 | Valorización | `900 − 612` | 288 |
 | Ventas | `510 − 408` | 102 |
-| Dividendos e intereses | dividendo neto | 30 |
+| Dividendos e intereses | dividendo recibido | 30 |
 | **Total** | `288 + 102 + 30` | **420** |
 
 Coincide con la ganancia calculada en la sección 5.
