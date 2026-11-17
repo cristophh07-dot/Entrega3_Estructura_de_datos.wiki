@@ -130,7 +130,7 @@ Detalles útiles:
 Aquí se registra el dinero que recibes de tus activos además de las ventas: dividendos, intereses y pagos de capital.
 
 1. Elige el **activo**. El menú **Tipo de flujo** solo ofrece lo que aplica a ese activo.
-2. Elige el **tipo de flujo**, la **fecha de pago** (en el calendario), el **valor bruto** (COP) y la **retención en la fuente** en porcentaje (vacía = 0).
+2. Elige el **tipo de flujo**, la **fecha de pago** (en el calendario), y el **valor recibido** (COP).
 3. Pulsa **Registrar flujo**.
 
 | Si el activo es... | Los tipos de flujo disponibles son |
@@ -138,7 +138,7 @@ Aquí se registra el dinero que recibes de tus activos además de las ventas: di
 | Una acción | Solo **Dividendo** |
 | Un CDT, bono o TES | **Interés**, **Capital** y **Otro** |
 
-El capital, por ejemplo, solo se puede elegir en renta fija. El valor neto es el valor bruto menos la retención. Para eliminar un flujo, selecciónalo en la tabla y pulsa **Eliminar seleccionado**.
+El capital, por ejemplo, solo se puede elegir en renta fija. El sistema no aplica retención en la fuente: se registra el valor tal como lo recibiste. Para eliminar un flujo, selecciónalo en la tabla y pulsa **Eliminar seleccionado**.
 
 ## 8. Mensajes de error frecuentes
 
